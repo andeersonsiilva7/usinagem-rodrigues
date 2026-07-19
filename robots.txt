@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://www.usinagemrodrigues.com.br/sitemap.xml
