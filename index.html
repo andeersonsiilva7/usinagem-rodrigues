@@ -102,7 +102,7 @@
             <a href="#inicio" class="logo">
 
                 <!-- Logo (trocar pela imagem futuramente) -->
-                <img src="imagens/logo-oficial.jpeg" alt="Usinagem Rodrigues" class="logo-img">
+                <img src="imagens/logo-atual.jpeg" alt="Usinagem Rodrigues" class="logo-img">
 
             </a>
 
@@ -121,6 +121,12 @@
                 <a href="#servicos">
 
                     Serviços
+
+                </a>
+
+                <a href="#produtos">
+
+                    Produtos
 
                 </a>
 
@@ -380,6 +386,203 @@
         </div>
 
     </section>
+
+    <!-- =====================================================
+     SEÇÃO DE PRODUTOS
+     Novos produtos podem ser adicionados copiando um card
+====================================================== -->
+
+    <section class="produtos-section" id="produtos">
+
+        <div class="container">
+
+            <!-- TÍTULO DA SEÇÃO -->
+            <div class="produtos-titulo">
+
+                <span class="produtos-etiqueta">
+                    Produtos
+                </span>
+
+                <h2>
+                    Soluções produzidas pela
+                    <span>Usinagem Rodrigues</span>
+                </h2>
+
+                <p>
+                    Conheça alguns dos produtos e componentes que
+                    fabricamos com precisão, qualidade e produção própria.
+                </p>
+
+            </div>
+
+
+            <!-- GRADE DE PRODUTOS -->
+            <div class="produtos-grid" id="produtosGrid">
+
+
+                <!-- ==========================================
+                 PRODUTO 1 — GONZOS
+            =========================================== -->
+
+                <article class="produto-card">
+
+                    <button class="produto-imagem-btn" type="button" data-imagem="imagens/produtos/Gonzos.jpeg"
+                        data-titulo="Gonzos — Produto próprio" aria-label="Ampliar imagem dos gonzos">
+
+                        <img src="imagens/produtos/Gonzos.jpeg" alt="Gonzos produzidos pela Usinagem Rodrigues"
+                            loading="lazy">
+
+                    </button>
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">
+                            Produto próprio
+                        </span>
+
+                        <h3>Gonzos</h3>
+
+                        <p>
+                            Gonzos fabricados em aço carbono e aço inox,
+                            disponíveis em medidas padrão e sob medida.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ==========================================
+                 PRODUTO 2 — SUBSTITUA DEPOIS
+            =========================================== -->
+
+                <article class="produto-card">
+
+                    <button class="produto-imagem-btn" type="button" data-imagem="imagens/produtos/Stellite.jpeg"
+                        data-titulo="Produto produzido pela Usinagem Rodrigues" aria-label="Ampliar imagem de Stellite">
+
+                        <img src="imagens/produtos/Stellite.jpeg" alt="Produto produzido pela Usinagem Rodrigues"
+                            loading="lazy">
+
+                    </button>
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">
+                            Alta precisão
+                        </span>
+
+                        <h3>Stellite 20</h3>
+
+                        <p>
+                            Componentes usinados em Stellite 20, desenvolvidos para aplicações de alta exigência, com
+                            excelente resistência ao desgaste, corrosão e calor extremo.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ==========================================
+                 PRODUTO 3 — SUBSTITUA DEPOIS
+            =========================================== -->
+
+                <article class="produto-card">
+
+                    <button class="produto-imagem-btn" type="button" data-imagem="imagens/produtos/Rolo-de-Carga.jpeg"
+                        data-titulo="Componente industrial" aria-label="Ampliar imagem do componente">
+
+                        <img src="imagens/produtos/Rolo-de-Carga.jpeg"
+                            alt="Componente industrial produzido pela empresa" loading="lazy">
+
+                    </button>
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">
+                            Produção própria
+                        </span>
+
+                        <h3>Rolo de Carga</h3>
+
+                        <p>
+                            Rolos de cargas usinados em aço inox, projetados para aplicações industriais
+                            de grande porte com alta precisão e durabilidade.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ==========================================
+                 PRODUTO 4 — SUBSTITUA DEPOIS
+            =========================================== -->
+
+                <article class="produto-card">
+
+                    <button class="produto-imagem-btn" type="button" data-imagem="imagens/produtos/Rolo-forno-industrial.jpeg"
+                        data-titulo="Projeto especial" aria-label="Ampliar imagem do projeto especial">
+
+                        <img src="imagens/produtos/Rolo-forno-industrial.jpeg"
+                            alt="Projeto especial desenvolvido pela empresa" loading="lazy">
+
+                    </button>
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">
+                            Sob medida
+                        </span>
+
+                        <h3>Rolo para Forno Industrial</h3>
+
+                        <p>
+                            Rolos usinados para fornos industriais, fabricados com alta
+                            precisão e resistência para aplicações em altas temperaturas.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            <!-- BOTÃO QUE MOSTRA OU ESCONDE OS PRODUTOS EXTRAS -->
+            <div class="produtos-acoes">
+
+                <button class="btn-ver-produtos" id="btnVerProdutos" type="button" aria-expanded="false">
+                    Ver todos os produtos
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+     MODAL PARA AMPLIAR AS IMAGENS
+====================================================== -->
+
+    <div class="produto-modal" id="produtoModal" aria-hidden="true">
+
+        <div class="produto-modal-conteudo" role="dialog" aria-modal="true" aria-labelledby="produtoModalTitulo">
+
+            <button class="produto-modal-fechar" id="produtoModalFechar" type="button"
+                aria-label="Fechar imagem ampliada">
+                ×
+            </button>
+
+            <img id="produtoModalImagem" src="" alt="">
+
+            <h3 id="produtoModalTitulo"></h3>
+
+        </div>
+
+    </div>
+
     <!-- ==========================================================
      DIFERENCIAIS
      Motivos para escolher a Usinagem Rodrigues
@@ -1141,9 +1344,13 @@
 
                 <h3>Contato</h3>
 
-                <p>(11) 93441-0171
+                <p>(11) 93441-0171</p>
 
-                <p>(11) 4680-7204</p>
+                <p>(11) 98471-7223</p>
+
+                <p>(11) 99430-4204</p>
+
+                <p>(11) 97617-9783</p>
 
 
                 <p>contato@usinagemrodrigues.com.br</p>

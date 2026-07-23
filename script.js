@@ -712,3 +712,172 @@ ${descricao}
     });
 
 }
+
+/* =====================================================
+   SEÇÃO DE PRODUTOS
+   - Exibe produtos extras
+   - Abre imagens em um modal
+====================================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    /* BOTÃO VER TODOS OS PRODUTOS */
+
+    const btnVerProdutos =
+        document.getElementById("btnVerProdutos");
+
+    const produtosExtras =
+        document.querySelectorAll(".produto-extra");
+
+    if (btnVerProdutos) {
+
+        btnVerProdutos.addEventListener(
+            "click",
+            function () {
+
+                const estaAberto =
+                    btnVerProdutos.getAttribute(
+                        "aria-expanded"
+                    ) === "true";
+
+                produtosExtras.forEach(function (produto) {
+
+                    produto.classList.toggle(
+                        "produto-visivel",
+                        !estaAberto
+                    );
+
+                });
+
+                btnVerProdutos.setAttribute(
+                    "aria-expanded",
+                    String(!estaAberto)
+                );
+
+                btnVerProdutos.textContent =
+                    estaAberto
+                        ? "Ver todos os produtos"
+                        : "Mostrar menos";
+
+            }
+        );
+
+    }
+
+
+    /* MODAL DE IMAGEM */
+
+    const produtoModal =
+        document.getElementById("produtoModal");
+
+    const produtoModalImagem =
+        document.getElementById("produtoModalImagem");
+
+    const produtoModalTitulo =
+        document.getElementById("produtoModalTitulo");
+
+    const produtoModalFechar =
+        document.getElementById("produtoModalFechar");
+
+    const botoesProduto =
+        document.querySelectorAll(
+            ".produto-imagem-btn, .produto-saiba-mais"
+        );
+
+
+    function abrirProdutoModal(botao) {
+
+        if (
+            !produtoModal ||
+            !produtoModalImagem ||
+            !produtoModalTitulo
+        ) {
+            return;
+        }
+
+        const imagem =
+            botao.dataset.imagem || "";
+
+        const titulo =
+            botao.dataset.titulo || "Produto";
+
+        produtoModalImagem.src = imagem;
+        produtoModalImagem.alt = titulo;
+        produtoModalTitulo.textContent = titulo;
+
+        produtoModal.classList.add("aberto");
+        produtoModal.setAttribute("aria-hidden", "false");
+
+        document.body.style.overflow = "hidden";
+
+    }
+
+
+    function fecharProdutoModal() {
+
+        if (!produtoModal) {
+            return;
+        }
+
+        produtoModal.classList.remove("aberto");
+        produtoModal.setAttribute("aria-hidden", "true");
+
+        document.body.style.overflow = "";
+
+        if (produtoModalImagem) {
+            produtoModalImagem.src = "";
+        }
+
+    }
+
+
+    botoesProduto.forEach(function (botao) {
+
+        botao.addEventListener(
+            "click",
+            function () {
+                abrirProdutoModal(botao);
+            }
+        );
+
+    });
+
+
+    if (produtoModalFechar) {
+
+        produtoModalFechar.addEventListener(
+            "click",
+            fecharProdutoModal
+        );
+
+    }
+
+
+    if (produtoModal) {
+
+        produtoModal.addEventListener(
+            "click",
+            function (event) {
+
+                if (event.target === produtoModal) {
+                    fecharProdutoModal();
+                }
+
+            }
+        );
+
+    }
+
+
+    document.addEventListener(
+        "keydown",
+        function (event) {
+
+            if (event.key === "Escape") {
+                fecharProdutoModal();
+            }
+
+        }
+    );
+
+});
