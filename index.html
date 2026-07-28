@@ -342,6 +342,12 @@
 
                         </option>
 
+                        <option>
+
+                            Manutenção
+
+                        </option>
+
                     </select>
 
                     <textarea name="descricao" placeholder="Descreva seu projeto..." rows="5" required></textarea>
@@ -522,8 +528,9 @@
 
                 <article class="produto-card">
 
-                    <button class="produto-imagem-btn" type="button" data-imagem="imagens/produtos/Rolo-forno-industrial.jpeg"
-                        data-titulo="Projeto especial" aria-label="Ampliar imagem do projeto especial">
+                    <button class="produto-imagem-btn" type="button"
+                        data-imagem="imagens/produtos/Rolo-forno-industrial.jpeg" data-titulo="Projeto especial"
+                        aria-label="Ampliar imagem do projeto especial">
 
                         <img src="imagens/produtos/Rolo-forno-industrial.jpeg"
                             alt="Projeto especial desenvolvido pela empresa" loading="lazy">
@@ -548,16 +555,16 @@
                 </article>
 
 
-            <!-- BOTÃO QUE MOSTRA OU ESCONDE OS PRODUTOS EXTRAS -->
-            <div class="produtos-acoes">
+                <!-- BOTÃO QUE MOSTRA OU ESCONDE OS PRODUTOS EXTRAS -->
+                <div class="produtos-acoes">
 
-                <button class="btn-ver-produtos" id="btnVerProdutos" type="button" aria-expanded="false">
-                    Ver todos os produtos
-                </button>
+                    <button class="btn-ver-produtos" id="btnVerProdutos" type="button" aria-expanded="false">
+                        Ver todos os produtos
+                    </button>
+
+                </div>
 
             </div>
-
-        </div>
 
     </section>
 
@@ -757,152 +764,140 @@
         </div>
 
     </section>
-    <!-- ==========================================================
-     SERVIÇOS
-     Principais serviços oferecidos pela empresa
-========================================================== -->
+  
+    <!-- =====================================================
+     GRADE DE SERVIÇOS
+     4 cards em duas linhas + Manutenção centralizada
+====================================================== -->
 
-    <section class="services" id="servicos">
+<div class="services-grid">
 
-        <div class="container">
+    <!-- =================================================
+         SERVIÇO 1 — USINAGEM EM GERAL
+    ================================================== -->
 
-            <!-- ==============================================
-             TÍTULO DA SEÇÃO
-        =============================================== -->
+    <article class="service-card">
 
-            <div class="section-header">
+        <img
+            src="imagens/usinagem-geral.jpeg"
+            alt="Serviços de usinagem em geral"
+        >
 
-                <span class="section-tag">
+        <div class="service-content">
 
-                    Nossos Serviços
+            <h3>Usinagem em Geral</h3>
 
-                </span>
-
-                <h2>
-
-                    Soluções completas em usinagem
-
-                </h2>
-
-                <p>
-
-                    Atendemos empresas de diversos segmentos,
-                    oferecendo fabricação de peças com qualidade,
-                    precisão e compromisso com os prazos.
-
-                </p>
-
-            </div>
-
-            <!-- ==============================================
-             GRID DE SERVIÇOS
-        =============================================== -->
-
-            <div class="services-grid">
-
-                <!-- ====================================== -->
-
-                <article class="service-card">
-
-                    <img src="imagens/usinagem-geral.jpeg">
-
-                    <div class="service-content">
-
-                        <h3>
-
-                            Usinagem em Geral
-
-                        </h3>
-
-                        <p>
-
-                            Fabricação de peças técnicas conforme
-                            desenho, amostra ou projeto.
-
-                        </p>
-
-                    </div>
-
-                </article>
-
-                <!-- ====================================== -->
-
-                <article class="service-card">
-
-                    <img src="imagens/estampa-a-frio.jpeg">
-
-                    <div class="service-content">
-
-                        <h3>
-
-                            Estamparia a Frio
-
-                        </h3>
-
-                        <p>
-
-                            Produção de componentes metálicos
-                            utilizando processos de alta precisão.
-
-                        </p>
-
-                    </div>
-
-                </article>
-
-                <!-- ====================================== -->
-
-                <article class="service-card">
-
-                    <img src="imagens/estampa-a-quente.jpeg">
-
-                    <div class="service-content">
-
-                        <h3>
-
-                            Estamparia a Quente
-
-                        </h3>
-
-                        <p>
-
-                            Soluções para peças que exigem elevada
-                            resistência mecânica e conformação.
-
-                        </p>
-
-                    </div>
-
-                </article>
-
-                <!-- ====================================== -->
-
-                <article class="service-card">
-
-                    <img src="imagens/projetos-especiais.jpeg">
-
-                    <div class="service-content">
-
-                        <h3>
-
-                            Projetos Especiais
-
-                        </h3>
-
-                        <p>
-
-                            Desenvolvimento e fabricação de peças
-                            conforme a necessidade do seu projeto.
-
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </div>
+            <p>
+                Fabricação de peças técnicas conforme desenho,
+                amostra ou projeto.
+            </p>
 
         </div>
+
+    </article>
+
+
+    <!-- =================================================
+         SERVIÇO 2 — ESTAMPARIA A FRIO
+    ================================================== -->
+
+    <article class="service-card">
+
+        <img
+            src="imagens/estampa-a-frio.jpeg"
+            alt="Serviços de estamparia a frio"
+        >
+
+        <div class="service-content">
+
+            <h3>Estamparia a Frio</h3>
+
+            <p>
+                Produção de componentes metálicos utilizando
+                processos de alta precisão.
+            </p>
+
+        </div>
+
+    </article>
+
+
+    <!-- =================================================
+         SERVIÇO 3 — ESTAMPARIA A QUENTE
+    ================================================== -->
+
+    <article class="service-card">
+
+        <img
+            src="imagens/estampa-a-quente.jpeg"
+            alt="Serviços de estamparia a quente"
+        >
+
+        <div class="service-content">
+
+            <h3>Estamparia a Quente</h3>
+
+            <p>
+                Soluções para peças que exigem elevada resistência
+                mecânica e conformação.
+            </p>
+
+        </div>
+
+    </article>
+
+
+    <!-- =================================================
+         SERVIÇO 4 — PROJETOS ESPECIAIS
+    ================================================== -->
+
+    <article class="service-card">
+
+        <img
+            src="imagens/projetos-especiais.jpeg"
+            alt="Desenvolvimento de projetos especiais"
+        >
+
+        <div class="service-content">
+
+            <h3>Projetos Especiais</h3>
+
+            <p>
+                Desenvolvimento e fabricação de peças conforme
+                a necessidade do seu projeto.
+            </p>
+
+        </div>
+
+    </article>
+
+
+    <!-- =================================================
+         SERVIÇO 5 — MANUTENÇÃO
+    ================================================== -->
+
+    <article class="service-card service-card-manutencao">
+
+        <img
+            src="imagens/manutenção.jpeg"
+            alt="Serviços de manutenção industrial"
+        >
+
+        <div class="service-content">
+
+            <h3>Manutenção</h3>
+
+            <p>
+                Serviços de manutenção, recuperação e ajustes em peças,
+                máquinas e componentes industriais.
+            </p>
+
+        </div>
+
+    </article>
+
+</div>
+<!-- FIM DA GRADE DE SERVIÇOS -->
 
     </section>
     <!-- ==========================================================
